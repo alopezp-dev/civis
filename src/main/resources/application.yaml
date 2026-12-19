@@ -1,3 +1,12 @@
 spring:
   application:
     name: civis
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+management:
+  endpoint:
+    health:
+      show-details: always
